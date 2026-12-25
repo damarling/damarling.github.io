@@ -29,7 +29,7 @@ body {
 }
 
 .randomclassplaceholdername {
-    font-size: 24px;
+    font-size: 20px;
     margin-top: 40px;
     text-align: center;
 }
@@ -37,4 +37,18 @@ body {
 .bottomofweb {
     text-align: center;
     margin-top: 40px;
+}
+
+.buttonimpostor {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.buttonimpostor:hover {
+    background-color: #0056b3;
 }
